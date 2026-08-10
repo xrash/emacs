@@ -1,0 +1,22 @@
+;;; -*- lexical-binding: t -*-
+
+(load "~/.emacs.d/src/disable-clutter")
+(load "~/.emacs.d/src/tree-sitter-grammars")
+(load "~/.emacs.d/src/packages")
+(load "~/.emacs.d/src/locate-project-root")
+(load "~/.emacs.d/src/oxfmt")
+(load "~/.emacs.d/src/window-switching")
+(load "~/.emacs.d/src/yank-to-clipboard")
+(load "~/.emacs.d/src/flymake-hotkeys")
+(load "~/.emacs.d/src/eldoc-hotkeys")
+
+(load "~/.emacs.d/src/languages/typescript")
+(load "~/.emacs.d/src/languages/javascript")
+(load "~/.emacs.d/src/languages/go")
+(load "~/.emacs.d/src/languages/rust")
+(load "~/.emacs.d/src/languages/odin")
+(load "~/.emacs.d/src/languages/markdown")
+(load "~/.emacs.d/src/languages/yaml")
+(load "~/.emacs.d/src/languages/json")
+(load "~/.emacs.d/src/languages/bash")
+(load "~/.emacs.d/src/languages/just")
